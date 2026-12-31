@@ -1,6 +1,6 @@
 {
     "name": "greip-node",
-    "version": "2.0.0",
+    "version": "2.0.5",
     "description": "Official Node.js library for Greip API",
     "author": {
         "name": "Greip",
