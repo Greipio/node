@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.5 — 2026-12-31
+
+### Changed
+
+- Updated dependencies: axios 1.22.0 → 1.23.0, dotenv 8.6.0 → 18.0.10, prettier 2.8.8 → 3.10.3, ts-jest 29.3.4 → 29.4.16.
+- Dependabot PRs now routed to maintainers; scheduled version updates disabled (security updates only).
+
 ## 2.0.0 — 2026-03-19
 
 ### Breaking
