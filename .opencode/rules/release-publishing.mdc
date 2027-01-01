@@ -15,7 +15,7 @@ This repository publishes `greip-node` to npm through `.github/workflows/publish
 
 ## Version files
 
-- - `package.json` — `version`
+- `package.json` — `version`
 - `package-lock.json` — root `version` and `packages[""].version` must match `package.json`
 - Tag format: `X.Y.Z` (for example `2.0.6`). The tag version must exactly match the manifest version, or the workflow fails before publishing.
 
